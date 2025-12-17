@@ -1,0 +1,138 @@
+{
+    "config": {
+        "adapter": [Function xhrAdapter
+        ],
+        "data": "{\"payload\":\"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\"}",
+        "env": {
+            "FormData": null
+        },
+        "headers": {
+            "Accept": "application/json, text/plain, */*",
+            "Accept-Language": null,
+            "Authorization": "Bearer 0d1b29ee1359e393e45816b68377e9c5",
+            "Content-Type": "application/json",
+            "XSRF-TOKEN": "CfDJ8GggQydBGXpGpYcdobrr4Q9xZD6Tzi3LxLVaYGcECXgo3sd3Xga-wHpoDbSJ7kD1o2WMUaFP5ydEjzmGCGQNCSJkcnGMrxxZubfysNvnlL_LhFyGCtHTHmPxjj1jkRVY1QrzK0G7ixyEwMUdxOu01cs"
+        },
+        "maxBodyLength": -1,
+        "maxContentLength": -1,
+        "method": "post",
+        "timeout": 50000,
+        "transformRequest": [
+            [Function transformRequest
+            ]
+        ],
+        "transformResponse": [
+            [Function transformResponse
+            ]
+        ],
+        "transitional": {
+            "clarifyTimeoutError": false,
+            "forcedJSONParsing": true,
+            "silentJSONParsing": true
+        },
+        "url": "https://uat.ashmore.sa/appRest/service/post",
+        "validateStatus": [Function validateStatus
+        ],
+        "xsrfCookieName": "XSRF-TOKEN",
+        "xsrfHeaderName": "X-XSRF-TOKEN"
+    },
+    "data": {
+        "msg": "Dear client, your request for subscription is successfully accepted ",
+        "status": 1,
+        "value": "362377"
+    },
+    "headers": {
+        "cache-control": "no-cache, no-store,public, max-age=3600",
+        "content-security-policy": "default-src 'self'",
+        "content-type": "application/json; charset=utf-8",
+        "date": "Wed, 24 Sep 2025 11:31:31 GMT",
+        "feature-policy": "geolocation 'none';midi 'none';notifications 'none';push 'none';sync-xhr 'none';microphone 'none';camera 'none';magnetometer 'none';gyroscope 'none';speaker 'self';vibrate 'none';fullscreen 'self';payment 'none';",
+        "permissions-policy": "geolocation=(), microphone=(), camera=()",
+        "pragma": "no-cache",
+        "referrer-policy": "no-referrer, strict-origin-when-cross-origin",
+        "server": "Microsoft-IIS/10.0",
+        "set-cookie": [
+            "XSRF-TOKEN=CfDJ8GggQydBGXpGpYcdobrr4Q8DIlzc2pStKuLMrmAkzdCjurx5-0EXpzFTZS79xWqLg3-BPsWQf0j1GbBvVMab_Y9MI71sr_AXWfinbl91xQS7uXuO7G6pohuxzLNaqNl2ldw2DWiEnQjpTxJftnEKgig; path=/; samesite=lax"
+        ],
+        "strict-transport-security": "max-age=31536000; includeSubDomains; preload, max-age=3600;includeSubDomains; preload",
+        "x-content-type-options": "nosniff, nosniff",
+        "x-xss-protection": "1; mode=block"
+    },
+    "request": {
+        "DONE": 4,
+        "HEADERS_RECEIVED": 2,
+        "LOADING": 3,
+        "OPENED": 1,
+        "UNSENT": 0,
+        "_aborted": false,
+        "_cachedResponse": undefined,
+        "_hasError": false,
+        "_headers": {
+            "accept": "application/json, text/plain, */*",
+            "accept-language": "null",
+            "authorization": "Bearer 0d1b29ee1359e393e45816b68377e9c5",
+            "content-type": "application/json",
+            "xsrf-token": "CfDJ8GggQydBGXpGpYcdobrr4Q9xZD6Tzi3LxLVaYGcECXgo3sd3Xga-wHpoDbSJ7kD1o2WMUaFP5ydEjzmGCGQNCSJkcnGMrxxZubfysNvnlL_LhFyGCtHTHmPxjj1jkRVY1QrzK0G7ixyEwMUdxOu01cs"
+        },
+        "_incrementalEvents": false,
+        "_lowerCaseResponseHeaders": {
+            "cache-control": "no-cache, no-store,public, max-age=3600",
+            "content-security-policy": "default-src 'self'",
+            "content-type": "application/json; charset=utf-8",
+            "date": "Wed, 24 Sep 2025 11:31:31 GMT",
+            "feature-policy": "geolocation 'none';midi 'none';notifications 'none';push 'none';sync-xhr 'none';microphone 'none';camera 'none';magnetometer 'none';gyroscope 'none';speaker 'self';vibrate 'none';fullscreen 'self';payment 'none';",
+            "permissions-policy": "geolocation=(), microphone=(), camera=()",
+            "pragma": "no-cache",
+            "referrer-policy": "no-referrer, strict-origin-when-cross-origin",
+            "server": "Microsoft-IIS/10.0",
+            "set-cookie": "XSRF-TOKEN=CfDJ8GggQydBGXpGpYcdobrr4Q8DIlzc2pStKuLMrmAkzdCjurx5-0EXpzFTZS79xWqLg3-BPsWQf0j1GbBvVMab_Y9MI71sr_AXWfinbl91xQS7uXuO7G6pohuxzLNaqNl2ldw2DWiEnQjpTxJftnEKgig; path=/; samesite=lax",
+            "strict-transport-security": "max-age=31536000; includeSubDomains; preload, max-age=3600;includeSubDomains; preload",
+            "x-content-type-options": "nosniff, nosniff",
+            "x-xss-protection": "1; mode=block"
+        },
+        "_method": "POST",
+        "_perfKey": "network_XMLHttpRequest_https://uat.ashmore.sa/appRest/service/post",
+        "_performanceLogger": {
+            "_closed": false,
+            "_extras": [Object
+            ],
+            "_pointExtras": [Object
+            ],
+            "_points": [Object
+            ],
+            "_timespans": [Object
+            ]
+        },
+        "_requestId": null,
+        "_response": "{\"payload\":\"Tkc5RDE5TkJQS1dDSE1JR1cxTzdLSkhMVERFM1VGMzHJhBNyHftBnO0Zf4nFD6qHiIOaFETkg1SjPPEZkyp6R35tNS1uMewoQtyN23jVNzXluI6i6md5Rnj1CnnXIXdvch8WCvEaH9N83xyMs/ViTAsnFzoqqBRbLUecMoXQwkWt9s3ARdOVC3cfeHGDqYAW\"}",
+        "_responseType": "",
+        "_sent": true,
+        "_subscriptions": [],
+        "_timedOut": false,
+        "_trackingName": "unknown",
+        "_url": "https://uat.ashmore.sa/appRest/service/post",
+        "readyState": 4,
+        "responseHeaders": {
+            "Cache-Control": "no-cache, no-store,public, max-age=3600",
+            "Content-Type": "application/json; charset=utf-8",
+            "Date": "Wed, 24 Sep 2025 11:31:31 GMT",
+            "Pragma": "no-cache",
+            "Server": "Microsoft-IIS/10.0",
+            "Set-Cookie": "XSRF-TOKEN=CfDJ8GggQydBGXpGpYcdobrr4Q8DIlzc2pStKuLMrmAkzdCjurx5-0EXpzFTZS79xWqLg3-BPsWQf0j1GbBvVMab_Y9MI71sr_AXWfinbl91xQS7uXuO7G6pohuxzLNaqNl2ldw2DWiEnQjpTxJftnEKgig; path=/; samesite=lax",
+            "Strict-Transport-Security": "max-age=31536000; includeSubDomains; preload, max-age=3600;includeSubDomains; preload",
+            "content-security-policy": "default-src 'self'",
+            "feature-policy": "geolocation 'none';midi 'none';notifications 'none';push 'none';sync-xhr 'none';microphone 'none';camera 'none';magnetometer 'none';gyroscope 'none';speaker 'self';vibrate 'none';fullscreen 'self';payment 'none';",
+            "permissions-policy": "geolocation=(), microphone=(), camera=()",
+            "referrer-policy": "no-referrer, strict-origin-when-cross-origin",
+            "x-content-type-options": "nosniff, nosniff",
+            "x-xss-protection": "1; mode=block"
+        },
+        "responseURL": "https://uat.ashmore.sa/appRest/service/post",
+        "status": 200,
+        "timeout": 50000,
+        "upload": {},
+        "withCredentials": true
+    },
+    "status": 200,
+    "statusText": undefined
+}

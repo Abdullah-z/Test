@@ -1,0 +1,103 @@
+{
+  "expo": {
+    "name": "Ashmore SA",
+    "slug": "ashmore",
+    "newArchEnabled": true,
+    "userInterfaceStyle": "automatic",
+    "description": "",
+    "primaryColor": "#00529c",
+    "version": "1.1.2",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "notification": {
+      "icon": "./assets/icon.png"
+    },
+    "plugins": [
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "compileSdkVersion": 35,
+            "targetSdkVersion": 35,
+            "buildToolsVersion": "35.0.0"
+          },
+          "ios": {
+            "deploymentTarget": "15.1",
+            "useFrameworks": "static"
+          }
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/icon.png"
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "The app accesses your photos to let you share them with your friends."
+        }
+      ],
+      "expo-font"
+    ],
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "cover",
+      "backgroundColor": "#fff"
+    },
+    "updates": {
+      "fallbackToCacheTimeout": 0
+    },
+    "assetBundlePatterns": [
+      "**/*",
+      "assets/*",
+      "src/assets/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.ashmore.sa",
+      "buildNumber": "2",
+      "infoPlist": {
+        "UIBackgroundModes": [
+          "fetch",
+          "remote-notification"
+        ],
+        "UIRequiresFullScreen": true,
+        "NSMicrophoneUsageDescription": "Enable Ashmore to...microphone...",
+        "NSCameraUsageDescription": "Enable Ashmore to access camera ...",
+        "NSPhotoLibraryUsageDescription": "Enable Ashmore to access photos...",
+        "NSUserActivityTypes": [
+          "INSendMessageIntent"
+        ],
+        "NSFaceIDUsageDescription": "Enable Ashmore to access Biometrics...",
+        "infoPlist": {
+          "NSAppTransportSecurity": {
+            "NSAllowsArbitraryLoads": true
+          }
+        }
+      }
+    },
+    "android": {
+      "permissions": [
+        "USE_BIOMETRIC",
+        "USE_FINGERPRINT"
+      ],
+      "versionCode": 6,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#fff"
+      },
+      "package": "com.ashmore.sa"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "6b63f928-1ae0-4e3e-a68b-dbd46f7b1383"
+      }
+    },
+    "owner": "ashmoresa"
+  }
+}
